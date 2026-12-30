@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Token Entry | TokenDisplay</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body data-page="entry">
+
+    <header>
+        <h2>TokenDisplay</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="entry.html">Token Entry</a>
+            <a href="display.html">Live Display</a>
+            <a href="staff.html">Staff</a>
+        </nav>
+    </header>
+
+    <main class="container narrow">
+
+        <h1>Token Entry</h1>
+
+        <section class="card">
+
+            <form id="entry-form">
+
+                <label for="customer">
+                    Customer Name (Optional)
+                </label>
+
+                <input
+                    type="text"
+                    id="customer"
+                    maxlength="80"
+                    placeholder="Enter customer name"
+                >
+
+                <label for="service">Select Service</label>
+
+                <select id="service" required>
+                    <option value="">Choose a service</option>
+                    <option value="1">Counter 1 - General</option>
+                    <option value="2">Counter 2 - Billing</option>
+                    <option value="3">Counter 3 - Support</option>
+                </select>
+
+                <button type="submit">
+                    Generate Token
+                </button>
+
+            </form>
+
+        </section>
+
+        <section id="ticket" class="ticket" hidden>
+            <h2>Your Token</h2>
+            <div id="issued" class="token"></div>
+            <p id="ticket-counter"></p>
+        </section>
+
+        <p id="message" role="status"></p>
+
+        <section class="card">
+            Customers Waiting
+            <strong id="waiting">0</strong>
+        </section>
+
+    </main>
+
+</body>
+</html>

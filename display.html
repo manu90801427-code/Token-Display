@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Live Display | TokenDisplay</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body data-page="display">
+
+    <header>
+        <h2>TokenDisplay</h2>
+
+        <nav>
+            <button id="sound">Enable Sound</button>
+            <button id="fullscreen">Full Screen</button>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="display-panel">
+
+            <h2>NOW SERVING</h2>
+
+            <div id="current" class="big-token">
+                —
+            </div>
+
+            <div id="counter" class="counter">
+                Waiting for a call
+            </div>
+
+        </section>
+
+        <section class="cards">
+
+            <article class="card">
+                <h2>Recently Called</h2>
+                <div id="recent"></div>
+            </article>
+
+            <article class="card">
+                <h2>Next in Queue</h2>
+                <div id="next"></div>
+            </article>
+
+            <article class="card">
+                <h2>Customers Waiting</h2>
+                <div id="waiting" class="token">0</div>
+            </article>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

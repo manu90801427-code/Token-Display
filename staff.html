@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Staff Dashboard | TokenDisplay</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body data-page="staff">
+
+    <header>
+        <h2>TokenDisplay</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="entry.html">Token Entry</a>
+            <a href="display.html">Live Display</a>
+            <a href="staff.html">Staff</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h1>Staff Dashboard</h1>
+
+        <section class="cards">
+
+            <article class="card">
+                <h2>Currently Serving</h2>
+                <div id="current" class="token">—</div>
+                <p id="counter">No active token</p>
+            </article>
+
+            <article class="card">
+                <h2>Customers Waiting</h2>
+                <div id="waiting" class="token">0</div>
+            </article>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Token Controls</h2>
+
+            <div class="actions">
+
+                <button id="call">
+                    Call Next Token
+                </button>
+
+                <button id="recall">
+                    Recall Token
+                </button>
+
+                <button id="complete">
+                    Complete Token
+                </button>
+
+                <button id="skip">
+                    Skip Token
+                </button>
+
+            </div>
+
+            <p>
+                Complete or skip the active token before calling
+                the next customer.
+            </p>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+        <section class="card">
+            <h2>Waiting Queue</h2>
+            <div id="queue"></div>
+        </section>
+
+        <section class="card">
+            <button id="reset" class="danger">
+                Reset System
+            </button>
+        </section>
+
+    </main>
+
+</body>
+</html>
